@@ -6,11 +6,11 @@
 
 **Visual studio code** : 
 
-NodeJS : 
+**NodeJS** : 
 
-Insomnia :login with github account 
+**Insomnia **:login with github account 
 
-Eclipse : during install choice package "for for Enterprise Java and Web Developers
+**Eclipse** : during install choice package "for for Enterprise Java and Web Developers
 
 Oracle Java JDK 17 : choice JDK 17 on DL page
 
@@ -22,7 +22,7 @@ GIT : To fixe use choice "standalone", 64 bit.
 
 Putty : 
 
-FileZilla : Choice client 
+**FileZilla **: Choice client 
 
 Virtualbox : DL "microsoft visual C++ 2019 redistribuable package", choice x64
              DL virtualbox, install.
