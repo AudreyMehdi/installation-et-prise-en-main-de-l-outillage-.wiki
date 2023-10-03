@@ -1,10 +1,10 @@
 # Generale Procedure
 
-**Go to official website, click on the dl button, install logiciel.**
+## **Go to official website, click on the dl button, install logiciel.**
 
-Flowgorithm : unzip the file and install
+**Flowgorithm** : unzip the file and install
 
-Visual studio code : 
+**Visual studio code** : 
 
 NodeJS : 
 
