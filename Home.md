@@ -8,7 +8,7 @@
 
 **NodeJS** : 
 
-**Insomnia **:login with github account 
+**Insomnia** :login with github account 
 
 **Eclipse** : during install choice package "for for Enterprise Java and Web Developers
 
