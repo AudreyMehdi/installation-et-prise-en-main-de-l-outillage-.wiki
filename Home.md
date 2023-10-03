@@ -23,20 +23,20 @@
 **Eclipse** : during install choice package "for for Enterprise Java and Web Developers
 (environnement de développement intégré)
 
-**Oracle Java JDK 17** : choice JDK 17 on DL page
+**Oracle Java JDK 17** : choose JDK 17 on DL page
 (De nombreuses applications, et même certains sites Web, ne fonctionnent pas si la version de bureau de Java n'est pas installée)
 
 **StarUML** : (logiciel de modélisation)
 
 **DBeaver Community** : (SQL admin) 
 
-**GIT** : To fixe use choice "standalone", 64 bit. (Sais pas ce que c'est??)
+**GIT** : To fixe use choose "standalone", 64 bit. (Sais pas ce que c'est??)
 
 **Putty** : (émulateur de terminal)
 
-**FileZilla** : Choice client (client FTP)
+**FileZilla** : Choose client (client FTP)
 
-**Virtualbox** : DL "microsoft visual C++ 2019 redistribuable package", choice x64 
+**Virtualbox** : DL "microsoft visual C++ 2019 redistribuable package", choose x64 
              DL virtualbox, install. (émulateur)
 
 **Vagrant** : (émulateur)
