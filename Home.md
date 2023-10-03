@@ -12,7 +12,7 @@
 
 **Eclipse** : during install choice package "for for Enterprise Java and Web Developers
 
-**Oracle Java JDK 17 **: choice JDK 17 on DL page
+**Oracle Java JDK 17 ** : choice JDK 17 on DL page
 
 **StarUML** : 
 
@@ -22,16 +22,16 @@
 
 **Putty** : 
 
-**FileZilla **: Choice client 
+**FileZilla ** : Choice client 
 
 **Virtualbox** : DL "microsoft visual C++ 2019 redistribuable package", choice x64
              DL virtualbox, install.
 
-**Vagrant**:
+**Vagrant** :
 
 **DrawIO Desktop**
 
-**Discord **: 
+**Discord ** : 
 
 **Chrome** : launch navigator, search "google chrome", DL, install
 
