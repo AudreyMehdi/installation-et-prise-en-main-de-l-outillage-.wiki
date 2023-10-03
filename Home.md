@@ -2,6 +2,13 @@
 
 ## **Go to official website, click on the dl button, install logiciel.**
 
+### To check the version of the logiciel : open logiciel, menu help, about and check the version. You can go on the officiel site to have news for the next version or changes.
+
+
+
+
+
+
 **Flowgorithm** : unzip the file and install
 
 **Visual studio code** : 
