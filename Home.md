@@ -12,27 +12,27 @@
 
 **Eclipse** : during install choice package "for for Enterprise Java and Web Developers
 
-Oracle Java JDK 17 : choice JDK 17 on DL page
+**Oracle Java JDK 17 **: choice JDK 17 on DL page
 
-StarUML : 
+**StarUML** : 
 
-DBeaver Community : 
+**DBeaver Community** : 
 
-GIT : To fixe use choice "standalone", 64 bit.
+**GIT** : To fixe use choice "standalone", 64 bit.
 
-Putty : 
+**Putty** : 
 
 **FileZilla **: Choice client 
 
-Virtualbox : DL "microsoft visual C++ 2019 redistribuable package", choice x64
+**Virtualbox** : DL "microsoft visual C++ 2019 redistribuable package", choice x64
              DL virtualbox, install.
 
-Vagrant:
+**Vagrant**:
 
-DrawIO Desktop
+**DrawIO Desktop**
 
-Discord : 
+**Discord **: 
 
-Chrome : launch navigator, search "google chrome", DL, install
+**Chrome** : launch navigator, search "google chrome", DL, install
 
 
