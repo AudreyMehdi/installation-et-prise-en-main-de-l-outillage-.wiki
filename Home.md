@@ -26,20 +26,20 @@
 **Oracle Java JDK 17** : choice JDK 17 on DL page
 (De nombreuses applications, et même certains sites Web, ne fonctionnent pas si la version de bureau de Java n'est pas installée)
 
-**StarUML** : 
+**StarUML** : (logiciel de modélisation)
 
-**DBeaver Community** : 
+**DBeaver Community** : (SQL admin) 
 
-**GIT** : To fixe use choice "standalone", 64 bit.
+**GIT** : To fixe use choice "standalone", 64 bit. (Sais pas ce que c'est??)
 
-**Putty** : 
+**Putty** : (émulateur de terminal)
 
-**FileZilla** : Choice client 
+**FileZilla** : Choice client (client FTP)
 
-**Virtualbox** : DL "microsoft visual C++ 2019 redistribuable package", choice x64
-             DL virtualbox, install.
+**Virtualbox** : DL "microsoft visual C++ 2019 redistribuable package", choice x64 
+             DL virtualbox, install. (émulateur)
 
-**Vagrant** :
+**Vagrant** : (émulateur)
 
 **DrawIO Desktop**
 
