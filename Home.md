@@ -30,14 +30,15 @@
 
 **DBeaver Community** : (SQL admin) 
 
-**GIT** : To fixe use choose "standalone", 64 bit. (Sais pas ce que c'est??)
+**GIT** : To fixe use choose "standalone", 64 bit. (Sais pas ce que c'est??)(il a offert un terminal pour faire un tric à lui)
 
 **Putty** : (émulateur de terminal)
 
-**FileZilla** : Choose client (client FTP)
+**FileZilla** : Choose client (client FTP)( communiquer des fichiers à distance sur server)
 
 **Virtualbox** : DL "microsoft visual C++ 2019 redistribuable package", choose x64 
              DL virtualbox, install. (émulateur)
+(émuler un ordi/windows/linux)
 
 **Vagrant** : (émulateur)
 
