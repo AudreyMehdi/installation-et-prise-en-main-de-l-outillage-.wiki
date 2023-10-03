@@ -12,14 +12,19 @@
 **Flowgorithm** : unzip the file and install
 
 **Visual studio code** : 
+(éditeur de texte)
 
-**NodeJS** : 
+**NodeJS** :
+(permet de faire fonctionner javascript en dehors du navigateur(côté serveur)) 
 
 **Insomnia** :login with github account 
+(envoyer des requête HTTP sur n'importe quel serveur)
 
 **Eclipse** : during install choice package "for for Enterprise Java and Web Developers
+(environnement de développement intégré)
 
 **Oracle Java JDK 17** : choice JDK 17 on DL page
+(De nombreuses applications, et même certains sites Web, ne fonctionnent pas si la version de bureau de Java n'est pas installée)
 
 **StarUML** : 
 
